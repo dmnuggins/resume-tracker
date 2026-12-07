@@ -159,6 +159,8 @@ _May 2024 – Present_
 - Reorganized IT documentation library on file server and SharePoint; standardized prefix naming conventions for cross-platform consistency
 - Wrote Ajera Cloud login and usage guide; published to SharePoint IT document library and file server employee resource center
 - Maintained runbooks and internal documentation for automation scripts, VDI image builds, and recurring IT procedures
+- Manage IT guides as content on the company's SharePoint intranet site
+- Publish and organize Zoom meeting recordings on the SharePoint intranet site for employee learning, including engineering workshops on key building and structural design code changes
 
 ### Disaster Recovery and Prep
 
@@ -243,6 +245,20 @@ _Nov 2020 – Jul 2022_
 
 - Provided Tier 1–2 support for 20+ staff across a hybrid remote environment
 - Built internal knowledge base using Google Sites, setting up the template for department maintainers to build their team specific sections
+
+### Website Content Management
+
+- Managed the company's WordPress landing page, which routed visitors to the direct-to-consumer (DTC) e-commerce site
+
+---
+
+## Offset Med LLC — Website Management (Contractor)
+
+_Dates: TBD (confirm before using on an application's work history)_
+
+### Website Content Management
+
+- Managed the company's Squarespace website: updated images and page content, maintained podcast links
 
 ---
 
