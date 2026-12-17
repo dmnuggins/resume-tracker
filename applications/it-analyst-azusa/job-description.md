@@ -79,6 +79,6 @@ The eligibility list may be used to fill future vacancies.
 ## Fit Notes
 
 - **Experience MQ (3 yrs diagnostics, installation, maintenance):** met. VCA (May 2024–present), iKrusher, Flex, and Five Acres IT Tech cover well over 3 years combined.
-- **Education MQ:** BS from Cal Poly Pomona exceeds the Associate's requirement. **Risk:** the posting also asks for "completion of industry-recognized certifications in current network infrastructure." CCNA is in progress, not complete. The "any combination of education, training, and/or experience" clause should help, but expect this to be the weak point at screening. Mention CCNA study status honestly.
+- **Education MQ:** BS from Cal Poly Pomona exceeds the Associate's requirement. The posting also asks for "completion of industry-recognized certifications in current network infrastructure." **Met:** CCNA passed Dec 2026. List it in the certifications section of the City application.
 - **Strong overlaps:** helpdesk + end-user training, desktop security/patching (Horizon gold images, Defender, Intune), vendor software evaluation and testing (App Volumes, VDI app integration), telephony (Zoom Phone migration, Poly/LLDP provisioning), hardware inventory, UPS/server maintenance.
 - **Police Department assignment:** possible polygraph and psych evaluation; CJIS within 6 months.

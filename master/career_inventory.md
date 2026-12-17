@@ -11,6 +11,17 @@
 
 ---
 
+## Certifications
+
+- CompTIA Security+ (2023)
+- Cisco CCNA (passed Dec 2026)
+
+## Regulatory Knowledge
+
+- FERPA: familiar with regulations governing student education records (knowledge, not hands-on compliance work)
+
+---
+
 ## Employment Gaps
 
 Reference for any application or interview question about continuous work history. Keep the framing direct and brief; don't over-explain.
@@ -143,9 +154,20 @@ _May 2024 – Present_
 - Re-enrolled BYOD endpoints from mergers and acquisitions into Intune and deployed ScreenConnect for fast remote admin access
 - SSH key configurations for GitLab instances
 
+### Windows Server
+
+- Administered Windows Server environments ranging from 2012 R2 through 2025
+- Spun up and managed file shares on Windows file servers
+- Ran infrastructure services on Windows Server: Active Directory, 10ZiG thin client management server, remote display management, Omnissa DEM, and App Volumes
+
+### Data & Reporting
+
+- Worked with our Data Scientist on data querying and maintenance report generation
+- _No Oracle or database design experience; don't claim either_
+
 ### Linux Servers
 
-- Set up and actively maintaining GitLab server instance to host internally developed code; upgraded instance to v19.0.1-ee to enable API protocol support for internal tooling integrations
+- Set up and actively maintaining GitLab server instance on Ubuntu Server 24.04 LTS to host internally developed code; upgraded instance to v19.0.1-ee to enable API protocol support for internal tooling integrations
 - Set up and configured WSL for Claude Code AI-assisted tooling for internal application development
 
 ### Updates/Adoption/Migration
@@ -192,7 +214,7 @@ _Not professional experience; use in Projects sections and interviews only_
 
 - SNMP monitoring of UniFi network equipment
 - Cisco IOS lab in Packet Tracer for CCNA prep: OSPF neighbors, VLAN trunking, ACLs, interface configuration
-- Cisco CCNA in progress (as of Nov 2026)
+- Cisco CCNA passed (Dec 2026); see Certifications
 
 ---
 

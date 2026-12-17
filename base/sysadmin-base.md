@@ -8,7 +8,7 @@
 
 ## PROFILE
 
-IT systems administrator with 4+ years of hands-on experience supporting Windows, virtualization, and cloud environments across multi-site organizations. Core competencies include VMware/Omnissa Horizon VDI administration (120+ concurrent users), Microsoft Intune endpoint management, Active Directory/Entra ID user lifecycle management, and Microsoft 365 tenant administration. CompTIA Security+ certified, with practical experience in PowerShell and Python scripting for operational automation, Fortinet firewall administration, and Darktrace security monitoring. Comfortable serving as a technical escalation resource and capable of owning projects end-to-end.
+IT systems administrator with 4+ years of hands-on experience supporting Windows, virtualization, and cloud environments across multi-site organizations. Core competencies include VMware/Omnissa Horizon VDI administration (120+ concurrent users), Microsoft Intune endpoint management, Active Directory/Entra ID user lifecycle management, and Microsoft 365 tenant administration. CompTIA Security+ and Cisco CCNA certified, with practical experience in PowerShell and Python scripting for operational automation, Fortinet firewall administration, and Darktrace security monitoring. Comfortable serving as a technical escalation resource and capable of owning projects end-to-end.
 
 ---
 
@@ -29,7 +29,7 @@ Dylan Nguyen
 **Security:** Darktrace, Microsoft Defender, BitLocker, endpoint security, ScreenConnect, BYOD management
 **Scripting & Automation:** PowerShell, Python, Microsoft Graph API, Omnissa DEM scripting
 **Platforms:** Windows 10/11, Windows Server, macOS, Google Workspace
-**Certifications:** CompTIA Security+; Cisco CCNA (in progress)
+**Certifications:** CompTIA Security+; Cisco CCNA
 
 ---
 
@@ -91,7 +91,7 @@ Dylan Nguyen
 ## CERTIFICATIONS
 
 - CompTIA Security+ | CompTIA | 2023
-- Cisco CCNA | Cisco | In Progress
+- Cisco CCNA | Cisco | 2026
 
 ---
 
